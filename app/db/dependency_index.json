@@ -1,0 +1,346 @@
+{
+  "inventory": {
+    "columns": {
+      "product_id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "decrement_stock_for_order",
+          "line": 17
+        },
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 37
+        },
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "get_low_stock",
+          "line": 51
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "check_stock_before_order",
+          "line": 52
+        }
+      ],
+      "quantity": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "decrement_stock_for_order",
+          "line": 17
+        },
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 37
+        },
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "get_low_stock",
+          "line": 51
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "check_stock_before_order",
+          "line": 52
+        }
+      ],
+      "updated_at": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "decrement_stock_for_order",
+          "line": 17
+        },
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 37
+        }
+      ],
+      "warehouse_id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "get_low_stock",
+          "line": 51
+        }
+      ],
+      "reorder_threshold": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "get_low_stock",
+          "line": 51
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "check_stock_before_order",
+          "line": 52
+        }
+      ]
+    }
+  },
+  "orders": {
+    "columns": {
+      "id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 17
+        }
+      ],
+      "product_id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        }
+      ],
+      "quantity": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        }
+      ],
+      "status": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 17
+        }
+      ],
+      "user_id": [
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 17
+        }
+      ],
+      "total_amount": [
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "place_order",
+          "line": 17
+        },
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 17
+        }
+      ],
+      "created_at": [
+        {
+          "service": "orders-service",
+          "file": "orders-service/db.py",
+          "function": "get_orders_for_user",
+          "line": 40
+        }
+      ]
+    }
+  },
+  "refunds": {
+    "columns": {
+      "id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ],
+      "order_id": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ],
+      "status": [
+        {
+          "service": "inventory-service",
+          "file": "inventory-service/db.py",
+          "function": "restock_for_refund",
+          "line": 31
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ],
+      "user_id": [
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        }
+      ],
+      "amount": [
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ],
+      "reason": [
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "request_refund",
+          "line": 22
+        },
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ],
+      "created_at": [
+        {
+          "service": "refunds-service",
+          "file": "refunds-service/db.py",
+          "function": "get_refunds_for_order",
+          "line": 49
+        }
+      ]
+    }
+  }
+}

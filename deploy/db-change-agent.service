@@ -1,0 +1,14 @@
+[Unit]
+Description=db-change-agent FastAPI backend
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/db-change-agent
+EnvironmentFile=/opt/db-change-agent/.env
+ExecStart=/usr/bin/docker run --rm --env-file /opt/db-change-agent/.env -p 8000:8000 db-change-agent:latest
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

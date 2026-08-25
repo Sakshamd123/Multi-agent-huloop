@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+langgraph
+langgraph-checkpoint-postgres
+langchain-core
+psycopg[binary,pool]
+supabase
+python-dotenv
+pydantic
+resend
+PyGithub
+groq
+openai
+anthropic

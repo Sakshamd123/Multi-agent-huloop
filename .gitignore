@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.env.local
